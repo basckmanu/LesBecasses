@@ -15,7 +15,7 @@ compatibility_flags = ["nodejs_compat"]
 # Sécurité : pas d'URL *.workers.dev ni de preview publique en production,
 # sinon /admin serait joignable en contournant Cloudflare Access.
 # (Pour tester en ligne sans domaine : utiliser l'environnement de test ci-dessous.)
-workers_dev = false
+workers_dev = true
 preview_urls = false
 
 [observability]
